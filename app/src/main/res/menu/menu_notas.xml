@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_notas_todas"
+        android:title="Ver Todas" />
+
+    <item
+        android:id="@+id/menu_notas_bajo"
+        android:title="Bajo Rendimiento" />
+
+    <item
+        android:id="@+id/menu_notas_acerca"
+        android:title="Acerca del módulo" />
+
+    <item
+        android:id="@+id/menu_notas_inicio"
+        android:title="Inicio" />
+
+    <item
+        android:id="@+id/menu_notas_cerrar"
+        android:title="Cerrar sesión" />
+
+</menu>

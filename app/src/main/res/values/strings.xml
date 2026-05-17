@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">EduManager</string>
+
+    <!-- ASIGNATURAS -->
+    <string-array name="asignaturas_array">
+        <item>Seleccionar asignatura</item>
+        <item>Matemáticas</item>
+        <item>Programación móvil</item>
+        <item>Innovación</item>
+        <item>Base de datos</item>
+        <item>Redes</item>
+    </string-array>
+
+    <!-- PRIORIDAD -->
+    <string-array name="prioridad_array">
+        <item>Seleccionar prioridad</item>
+        <item>Alta</item>
+        <item>Media</item>
+        <item>Baja</item>
+    </string-array>
+
+    <!-- TIPO FILTRO -->
+    <string-array name="tipo_busqueda_array">
+        <item>Selecciona filtro</item>
+        <item>Asignatura</item>
+        <item>Prioridad</item>
+    </string-array>
+
+</resources>

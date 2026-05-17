@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="360dp"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white"
+    android:gravity="start"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <!-- Título -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Detalle de Asignatura"
+        android:textColor="#042C5E"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <!-- Nombre -->
+    <TextView
+        android:id="@+id/txtDetalleNombre"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="Matemáticas"
+        android:textColor="#042C5E"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- Docente -->
+    <TextView
+        android:id="@+id/txtDetalleDocente"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Docente: Juan Rodríguez"
+        android:textColor="#4B5563"
+        android:textSize="16sp" />
+
+    <!-- Descripción -->
+    <TextView
+        android:id="@+id/txtDetalleDescripcion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Álgebra y geometría"
+        android:textColor="#6B7280"
+        android:textSize="15sp" />
+
+    <!-- Botón -->
+    <Button
+        android:id="@+id/btnCerrar"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="#042C5E"
+        android:gravity="center"
+        android:text="Cerrar"
+        android:textAllCaps="false"
+        android:textColor="@android:color/white"
+        app:cornerRadius="10dp" />
+
+</LinearLayout>

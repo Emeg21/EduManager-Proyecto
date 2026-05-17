@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_Inicio"
+        android:title="Inicio" />
+
+    <item
+        android:id="@+id/menu_Acercade"
+        android:title="Acerca de" />
+
+    <item
+        android:id="@+id/menu_Borrar"
+        android:title="Borrar datos" />
+
+    <item
+        android:id="@+id/menu_Cerrar"
+        android:title="Cerrar sesión" />
+
+</menu>
